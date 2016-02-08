@@ -73,7 +73,7 @@ Storage services are the gateway for handling data related requests, either from
       "datetime": "2016-02-08 18:56:00"  
     }  
 
-12. GET /lifefit-ss/measureTypes  HTTP/1.1
+12. GET /lifefit-ss/measureTypes  HTTP/1.1  
     Accept: application/json  
 
 13. GET /lifefit-ss/measureTypes/goal/list  HTTP/1.1  
